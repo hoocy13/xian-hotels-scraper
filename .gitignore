@@ -1,0 +1,24 @@
+# 环境变量（含密钥）
+.env
+
+# Chrome / Playwright 用户数据（运行时生成，体积大）
+chrome_ctrip_profile/
+ctrip_combined_profile/
+playwright_ctrip_profile/
+
+# 调试截图
+screenshots/
+
+# 运行缓存
+ai_cache.json
+hotel_ids.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# 系统文件
+.DS_Store
+Thumbs.db

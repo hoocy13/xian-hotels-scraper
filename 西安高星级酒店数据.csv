@@ -1,0 +1,151 @@
+﻿序号,酒店名称,酒店星级,所在区域/详细地址,开业时间,装修时间,房间数（间）,房间数数据来源,所属酒店集团,基础房型价格（元）,运营模式（委托运营/加盟/特许经营）
+1,西安万丽酒店(大雁塔万象城店),5钻,陕西西安雁塔区曲江新区汇新路355号,2018年,,396,携程,,788,独立运营
+2,西安高新区福朋喜来登酒店,5钻,陕西西安长安区高新区西太路900号丝路 (西安) 前海园8号楼,2024年,,203,携程,,405,
+3,西安金花大酒店（通化门地铁站）,5钻,陕西西安新城区长乐西路8号,1985年,2017年,349,携程,,340,
+4,西安钟楼诺富特酒店（钟鼓楼回民街店）,5钻,陕西西安新城区案板街16号 (市中心易俗社街区),2020年,,198,携程,,570,
+5,西安钟楼开元名都酒店(钟鼓楼店),"{'star': 5, 'starType': 0}",陕西西安莲湖区桥梓口路1号,2025年,,282,携程,,476,独立运营
+6,西安广成皇冠假日酒店（大明宫西地铁站店）,"{'star': 5, 'starType': 0}",陕西西安未央区二环北路西段6号广成国际中心1号楼,2024年,,268,携程,,620,
+7,西安海荣JW万豪酒店（文景路地铁站店）,"{'star': 5, 'starType': 0}",陕西西安未央区凤城八路168号,2023年,,333,携程,,709,
+8,西安钟楼福朋喜来登酒店（回民街店）,"{'star': 5, 'starType': 0}",陕西西安莲湖区西大街79号,2025年,,214,携程,,603,
+9,西安诺世嘉顿酒店,"{'star': 5, 'starType': 0}",陕西西安未央区开元路210号,2021年,2021年,225,携程,,499,
+10,西安盛美利亚酒店（大雁塔大唐不夜城店）,"{'star': 5, 'starType': 0}",陕西西安雁塔区曲江池西路1666号,2014年,,380,携程,,737,
+11,西安铂金万澳胜利饭店（永宁门明城墙店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安碑林区环城南路中段2号,2021年,,135,携程,,499,独立运营
+12,西安高新JW万豪酒店（科技二路地铁站店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区唐延路15号,2023年,,319,携程,,739,
+13,海棠·御雅温泉酒店（华清宫店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安临潼区骊山街道健康路69号,2025年,,82,携程,,519,
+14,西安大雁塔大唐不夜城雅致酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区芙蓉西路106号,2019年,,151,携程,,623,
+15,西安芙蓉阁酒店（大雁塔大唐不夜城店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区雁南一路1号,2018年,,199,携程,,818,
+16,西安君悦酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区锦业路12号,2018年,,380,携程,,840,
+17,西安陕宾雀笙酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区丈八北路1号 (丈八东路陕西宾馆东门19号楼),2017年,2017年,354,携程,,435,
+18,西安高新丽芮酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区科技路6号,2023年,,171,携程,,458,
+19,西安大明宫诺富特酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安未央区未央路33号,2024年,,201,携程,,460,
+20,西安东舍酒店（钟鼓楼回民街店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安碑林区南大街粉巷向西300米,2016年,2020年,154,携程,,434,自营
+21,西安富力希尔顿酒店（钟鼓楼明城墙店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安新城区东新街199号,2011年,,309,携程,,700,
+22,西安豪享来温德姆至尊酒店（大唐不夜城大雁塔店）,"{'star': 5, 'starType': 1, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_star5_20180824.png'}",陕西西安雁塔区慈恩东路208号,2014年,,565,携程,,599,
+23,西安德尔塔酒店（龙首原地铁站店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安未央区龙首北路西段22号,2023年,,282,携程,,548,独立运营
+24,西安唐华华邑酒店（大雁塔大唐不夜城店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区曲江新区雁引路40号,2020年,,168,携程,,1034,
+25,西安高新洲际酒店（延平门地铁站店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区高新区团结南路11号,2019年,2023年,297,携程,,743,独立运营
+26,西安皇苑华美达广场酒店（大雁塔万象城店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区雁南五路1958号,2015年,,344,携程,,487,
+27,西安曲江希尔顿嘉悦里酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区曲江新区雁南一路15号大唐不夜城,2022年,,125,携程,,1036,
+28,西安金陵紫金山酒店（西安城墙洒金桥美食街店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安莲湖区环城西路328号,2025年,,245,携程,,496,
+29,西安钟楼永宁门雅致酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安碑林区南大街2号,2024年,,75,携程,,528,
+30,西安奥体中心丽芮酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安灞桥区灞渭大道2021-1号,2025年,,133,携程,,413,
+31,西安永宁门大景城堡酒店,"{'star': 5, 'starType': 1, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_star5_20180824.png'}",陕西西安碑林区环城南路西段12号,1993年,2017年,320,携程,,571,
+32,西安香格里拉大酒店,"{'star': 5, 'starType': 1, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_star5_20180824.png'}",陕西西安雁塔区科技路38号乙,2007年,2018年,393,携程,,716,独立运营
+33,西安凯悦酒店,"{'star': 5, 'starType': 1, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_star5_20180824.png'}",陕西西安雁塔区曲江池东路988号,2016年,2019年,298,携程,,,
+34,西安喜来登大酒店（土门地铁站店）,"{'star': 5, 'starType': 1, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_star5_20180824.png'}",陕西西安莲湖区丰镐东路262号,1991年,2015年,365,携程,,520,独立运营
+35,陕西世纪金源大饭店（西等驾坡地铁站店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安新城区建工路19-1号,2008年,2018年,389,携程,,359,
+36,西安机场空港大酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安西安咸阳国际机场T3航站楼出发大厅322门内向西50米,2015年,2015年,297,携程,,350,
+37,西安大明宫明城墙城际酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安新城区笃臣路6号,2024年,,147,携程,,414,
+38,西安浐灞艾美酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安未央区浐灞生态区欧亚大道西段6号,2017年,2020年,346,携程,,739,
+39,天宇菲尔德国际大酒店（航天大道地铁站金辉广场店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安长安区西安航天经济技术开发区神舟3路239号,2015年,2019年,294,携程,,389,
+40,西安铂菲朗酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安未央区凤城七路101号,2018年,,337,携程,,509,加盟
+41,西安经开voco酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安未央区凤城九路39号,2018年,2022年,226,携程,,570,
+42,西安爵乐府大酒店（历史博物馆省体育场地铁站店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区长安中路108号 (长安立交西南角),2015年,2015年,200,携程,,518,
+43,西安西藏大厦开元名都大酒店（西安城墙店）,"{'star': 5, 'starType': 1, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_star5_20180824.png'}",陕西西安碑林区友谊东路333号,2016年,,321,携程,,521,
+44,西安皇冠假日酒店（小雁塔西安博物院店）,"{'star': 5, 'starType': 1, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_star5_20180824.png'}",陕西西安碑林区朱雀路中段1号,2012年,2013年,312,携程,,518,
+45,西安浐灞蔚景温德姆酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安灞桥区元朔大道东段5350号3号楼,2025年,,142,携程,,498,
+46,西安蓝海风万怡酒店（霸城门地铁站店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安未央区凤城二路37号,2018年,2019年,264,携程,,396,
+47,西安浐灞喜来登酒店（务庄地铁站）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安灞桥区欧亚大道777号浐灞自贸中心C座,2022年,,228,携程,,685,独立运营
+48,西安广成大酒店(大唐西市地铁站西稍门机场大巴店),"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安莲湖区劳动南路中段,2013年,2018年,377,携程,,339,
+49,西安临潼悦椿温泉酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安临潼区悦椿东路8号,2014年,,400,携程,,697,独立运营
+50,西安天朗时代大酒店（明城墙玉祥门地铁站店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安莲湖区环城西路北段360号,2008年,2019年,266,携程,,349,
+51,西安高新区万豪酒店(丈八四路地铁站店),"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区高新区锦业路50号,2025年,,232,携程,,719,
+52,陕西宾馆,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区丈八北路一号,1954年,2012年,991,携程,,373,
+53,西安星河云谷酒店（航天城东长安街地铁站店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安长安区雁塔南路398号,2025年,,54,携程,,628,
+54,西安大唐芙蓉园芳林苑酒店（大唐不夜城店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区曲江新区芙蓉西路99号大唐芙蓉园东门,2005年,2021年,44,携程,,888,
+55,西安秦都传奇voco酒店（白家口地铁站店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安莲湖区杏园路555号,2023年,,136,携程,,520,独立运营
+56,曲江国际饭店（西安大雁塔店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区西影路46号,2013年,,300,携程,,413,独立运营
+57,西安浐灞凯悦酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安未央区辛家庙街道欧亚大道3566号欧亚国际三期商业4号楼,2025年,,310,携程,,788,
+58,西安国际会议中心（香湖湾地铁站）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安灞桥区浐灞生态区世博大道2626号西安国际会议中心2号楼,2020年,,239,携程,,699,
+59,西安金辉铂尔曼酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安未央区辛家庙街道北辰东路188号,2025年,,452,携程,,395,加盟
+60,西安悦豪酒店（大都荟丰庆公园地铁站店）,"{'star': 5, 'starType': 1, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_star5_20180824.png'}",陕西西安雁塔区二环南路西段180号,2012年,,406,携程,,78,加盟
+61,西安高新希尔顿酒店,"{'star': 5, 'starType': 1, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_star5_20180824.png'}",陕西西安雁塔区沣惠南路22号,2011年,2017年,318,携程,,550,加盟
+62,西安豪享来温德姆至尊公寓,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区慈恩东路398号,2016年,,87,携程,,749,加盟
+63,西安高新英迪格酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安长安区西沣辅道126号,2026年,,99,携程,,588,加盟
+64,西安大天瑞斯丽酒店（延平门地铁站）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区高新区团结南路10号,2017年,,108,携程,,378,加盟
+65,西安安朴酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区天谷八路西安软件新城二期C4栋,2019年,,293,携程,,408,加盟
+66,西安高新凯悦尚萃酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区鱼化一路3500号,2023年,,230,携程,,681,加盟
+67,西安蓝溪国际酒店（大都荟科技路地铁站）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区高新四路高新九号,2016年,2021年,491,携程,,458,加盟
+68,西安伊敦雅高诺富特酒店（奥体中心店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安灞桥区欧亚大道5588号,2023年,,229,携程,,389,加盟
+69,西安索菲特人民大厦（钟鼓楼五路口地铁站店）,"{'star': 5, 'starType': 1, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_star5_20180824.png'}",陕西西安新城区东新街319号,2005年,2010年,178,携程,,550,加盟
+70,西安建国饭店（长乐公园地铁站店）,"{'star': 5, 'starType': 1, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_star5_20180824.png'}",陕西西安碑林区互助路2号,1989年,2017年,600,携程,,68,加盟
+71,西安浐灞华邑酒店（国际会展中心店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安灞桥区浐灞世博大道5167号,2021年,,265,携程,,679,加盟
+72,西安汉乐府酒店（汉城湖店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安未央区汉城湖景区大风阁北侧50米,2018年,2018年,67,携程,,498,加盟
+73,西安唐隆国际酒店（大雁塔大唐不夜城店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区雁南四路98号,2013年,,195,携程,,602,加盟
+74,西安大唐西市酒店（高新西北工业大学地铁站）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安莲湖区劳动南路118号西市五坊,2012年,,103,携程,,798,加盟
+75,西安高新区喜来登酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区高新区天谷七路99号,2022年,,321,携程,,609,加盟
+76,西安天朗森柏大酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区高新区丈八北路380号,2012年,2013年,226,携程,,315,加盟
+77,西安豪华美居人民大厦 (钟鼓楼五路口地铁站店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安新城区东新街319号,2004年,,194,携程,,560,加盟
+78,西安新罗汇纹酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安长安区高新区骏业路900号,2026年,,264,携程,,592,加盟
+79,西安阳光国际大酒店（西安火车站五路口地铁站店）,"{'star': 5, 'starType': 1, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_star5_20180824.png'}",陕西西安新城区解放路177号,2011年,,287,携程,,500,加盟
+80,西安沣东逸宸酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安长安区沣东新城镐京大道186号,2020年,,358,携程,,409,加盟
+81,西安天域凯莱大饭店（建筑科技大学李家村地铁站店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安碑林区雁塔北路1号,2004年,2019年,327,携程,,375,加盟
+82,西安锦江国际酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安灞桥区浐灞生态区欧亚大道西段6号,2008年,2020年,353,携程,,528,加盟
+83,西安W酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png', 'superStar': 1}","陕西西安雁塔区曲江池东路333号, 毗邻曲江池遗址公园",2018年,2018年,372,携程,,1365,加盟
+84,陕西师范大学国际教育大厦,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安长安区西长安街620号,2025年,,271,携程,,379,加盟
+85,西安国际创新人才交流中心,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安临潼区陕鼓大道8号,2006年,2013年,280,携程,,414,加盟
+86,西安华海酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安未央区浐灞生态区灞河西路666号,2019年,,80,携程,,559,加盟
+87,西安新兴温泉雅高瑞士酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安灞桥区柳雪路1006号,2019年,,112,携程,,408,加盟
+88,西安沣东紫锦酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安长安区沣东新城沣东一路9号,,,,携程,,400,加盟
+89,西安丽思卡尔顿酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png', 'superStar': 1}",陕西西安雁塔区科技二路50号,2019年,,283,携程,,1445,加盟
+90,西安曲江惠宾苑宾馆(大雁塔大唐不夜城店),"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区雁塔南路南段388号,2003年,2010年,299,携程,,353,加盟
+91,西安吉源国际酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安长安区西长安街555号,2014年,,316,携程,,445,加盟
+92,西安创想中心贵宾楼,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安高陵区通远街道高泾路文体中心,2025年,,270,携程,,388,加盟
+93,西安华清御汤酒店（华清宫店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png', 'superStar': 1}",陕西西安临潼区华清路038号,2016年,2017年,75,携程,,1495,自营
+94,西安索菲特传奇酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png', 'superStar': 1}",陕西西安新城区东新街319号,2014年,2014年,71,携程,,1679,加盟
+95,西安央辰酒店（永兴坊明城墙店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安新城区解放门街道办尚爱路123号皇城坊2号楼,2023年,,16,携程,,1288,加盟
+96,西安经开瑾程酒店（文景路地铁站店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安未央区明光路86号联益中心1楼,2021年,,251,携程,,58,加盟
+97,西安永昌国际酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安未央区二环北路西段55号,2016年,,154,携程,,58,加盟
+98,西安天骊君廷酒店（太白南路地铁站店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}","陕西西安雁塔区太白南路198号, 近科技二路",2014年,,255,携程,,,加盟
+99,西安西咸诺富特酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西咸阳秦都区西咸新区沣泾大道西一路1号西咸大厦北侧,2021年,,301,携程,,422,加盟
+100,西安盛捷新地城服务公寓（省体育场店）,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安雁塔区南二环西段64号,2016年,,156,携程,,490,加盟
+101,西安星河湾酒店,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西咸阳渭城区西咸新区秦汉新城兰池大道中段,2017年,,331,携程,,398,加盟
+102,西安龙首原大明宫美居酒店,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安未央区盛龙广场B区3单元,2023年,,150,携程,,58,加盟
+103,执隐民宿（西安大唐不夜城大雁塔店）,"{'star': 5, 'starType': 2, 'starIconUrl': 'https://pages.c-ctrip.com/wireless-app/imgs/T2Images/0623/ic_new_circle5@3x.png'}",陕西西安雁塔区西步行街E栋,2023年,,25,携程,,120,加盟
+104,MEILIE翎民宿(钟楼回民街店),"{'star': 5, 'starType': 2, 'starIconUrl': 'https://pages.c-ctrip.com/wireless-app/imgs/T2Images/0623/ic_new_circle5@3x.png'}",陕西西安莲湖区北大街188号江成美国际B座16层,,,,携程,,500,加盟
+105,,"{'star': 5, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond5_20180824.png'}",陕西西安临潼区陕鼓大道8号,2023年,,61,携程,,300,加盟
+106,汉庭酒店(西安雁塔西路美院店),"{'star': 2, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond2_20180824.png'}",陕西西安雁塔区雁塔西路双鱼花园C座5楼,2013年,2021年,65,携程,,300,加盟
+107,美豪酒店(西安城墙玉祥门地铁站店),"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安莲湖区大庆路44号,2026年,,75,携程,,500,加盟
+108,西安钟楼碑林博物馆亚朵酒店,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区柏树林大街19号,2026年,,76,携程,,48,加盟
+109,西安钟楼南门希尔顿惠庭酒店,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区文艺路街道文艺北路228号1栋1单元,2025年,,127,携程,,200,加盟
+110,西安南门古城墙希尔顿欢朋酒店,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区环城南路西段18号C栋,2024年,,208,携程,,88,加盟
+111,西安钟楼永宁门万达美华酒店,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区南关正街89号,2024年,,148,携程,,100,加盟
+112,禧唐酒店(西安大雁塔大唐不夜城店),"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安雁塔区大雁塔北广场慈恩西路2089号,2013年,2026年,181,携程,,29,加盟
+113,西安金莎国际酒店（历史博物馆小寨地铁站店）,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安雁塔区长安中路65号,2014年,2018年,480,携程,,100,加盟
+114,西安钟楼北大街希尔顿欢朋酒店,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安莲湖区北大街382号,2019年,,156,携程,,120,加盟
+115,美豪丽致酒店(西安钟鼓楼回民街店),"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安莲湖区西大街79号,2016年,2016年,74,携程,,10,加盟
+116,美豪|Mehood Theater Hotel 大明宫国家公园龙首原地铁站酒店,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安未央区龙首原十字北200米路西荣豪大厦 (地铁2号线龙首原站A出口向北200米),2013年,2024年,94,携程,,40,加盟
+117,西安钟楼大差市地铁站亚朵酒店,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区和平路65号1幢,2023年,,142,携程,,48,加盟
+118,西安小雁塔体育场美居酒店,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区长安路18号,2023年,,113,携程,,58,加盟
+119,合丨艺术酒店(西安钟鼓楼广场永宁门店),"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区朱雀大街72号,2019年,2025年,39,携程,,150,加盟
+120,宜尚酒店（西安朝阳门永兴坊店）,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安新城区东新街2号丹尼尔中山门小区31号楼1幢,2025年,,113,携程,,38,加盟
+121,橙羽橙皓酒店（西安钟鼓楼永宁门地铁站店）,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区南门外环城南路16号,2017年,2022年,190,携程,,38,加盟
+122,美豪丽致酒店(西安永兴坊大差市地铁站店),"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安新城区尚俭路160号,2017年,2018年,90,携程,,30,加盟
+123,南枫酒店(西安钟鼓楼回民街店),"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安莲湖区西梆子市街18号1幢1单元,2025年,,154,携程,,100,加盟
+124,建国璞隐酒店(西安钟楼永宁门地铁站店),"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区南关正街66号王府井百货7层,2019年,2025年,129,携程,,58,加盟
+125,西安钟楼北大街地铁站亚朵酒店,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安莲湖区莲湖路23号,2017年,2026年,151,携程,,48,加盟
+126,朵兰达V酒店（西安钟楼永宁门地铁站店）,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区文艺北路180号,2025年,,62,携程,,30,加盟
+127,锦江都城酒店(西安钟楼大差市地铁站店),"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安新城区解放路110号,2021年,2022年,134,携程,,35,加盟
+128,美豪丽致酒店(西安钟鼓楼南门店),"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区竹笆市7号,2019年,,157,携程,,38,加盟
+129,建国璞隐酒店(西安大雁塔大唐不夜城店),"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安雁塔区红专南路8号,2016年,2021年,166,携程,,58,加盟
+130,菲林酒店（西安钟鼓楼回民街店）,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区南广济街36号,2018年,2018年,131,携程,,30,加盟
+131,西安龙首原城际酒店,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安未央区未央路33号,2026年,,145,携程,,80,加盟
+132,西安钟楼美居酒店,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安新城区西新街8号 (西安青少年宫西隔壁),2019年,,218,携程,,58,加盟
+133,西安麦客达温德姆酒店（古城墙永宁门店）,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区友谊西路153号-A,2024年,,83,携程,,58,加盟
+134,美丽豪酒店（西安钟楼永宁门店）,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区朱雀大街180号,,,,携程,,299,加盟
+135,AI住未来酒店（西安钟鼓楼五路口地铁站店）,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安新城区解放路与西四路交叉口向西100米万达广场正对面,2020年,,69,携程,,600,加盟
+136,富森城市酒店(西安回民街钟鼓楼店),"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区东大街菊花园9号,2010年,2025年,137,携程,,39,加盟
+137,秋果酒店(西安钟楼北大街地铁站店),"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安莲湖区北大街444号中祥大厦1-2号,2019年,,107,携程,,28,加盟
+138,西安新兴雅高诺富特酒店（长乐公园地铁站店）,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区互助路9号,2017年,2021年,341,携程,,70,加盟
+139,喜马拉雅酒店(西安钟楼地铁站店),"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区东大街骡马市步行街2号,2023年,,118,携程,,35,加盟
+140,欢宅·国风艺术酒店(洒金桥美食街玉祥门地铁站店),"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安莲湖区大庆路96号,2013年,2017年,96,携程,,270,加盟
+141,丽呈東谷酒店（西安钟楼回民街店）,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安新城区南新街32号,2021年,,91,携程,,38,加盟
+142,艾豪森酒店（西安回民街钟楼地铁站店）,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",,,,,携程,,,
+143,AI住未来酒店（西安市龙首原大明宫西地铁站店）,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安未央区文景路89号,2015年,2023年,112,携程,,38,加盟
+144,美豪丽致酒店(西安古城墙西北大学店),"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安莲湖区丰庆路39号御溪望城4号楼,2021年,,103,携程,,270,加盟
+145,南流景·SOLHOTEL酒店(钟鼓楼永宁门地铁站店),"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区环城南路48号,2025年,,37,携程,,120,加盟
+146,云和夜泊酒店(西安钟鼓楼南门店),"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区文艺北路190号,2021年,,175,携程,,100,加盟
+147,艺龙酒店（西安陕西历史博物馆体育场地铁站店),"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区长安路街道南二环东段3号,2020年,,179,携程,,35,加盟
+148,,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区湘子庙街68号,2020年,,34,携程,,99,加盟
+149,西安美丽豪酒店（西安古城墙长乐门地铁站店）,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安碑林区东关正街181号金叶大厦,2024年,,105,携程,,130,加盟
+150,西安大雁塔大唐不夜城美居酒店,"{'star': 4, 'starType': 0, 'starIconUrl': 'https://webresource.c-ctrip.com/ResH5HotelOnline/R1/hotel_detail_icon_diamond4_20180824.png'}",陕西西安雁塔区雁塔西路6号,2019年,,152,携程,,30,加盟
